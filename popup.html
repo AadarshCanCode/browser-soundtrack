@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browser Soundtrack Engine</title>
+    <link rel="stylesheet" href="popup.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="logo">Soundtrack <span>Engine</span></h1>
+            <div class="toggle-wrapper">
+                <input type="checkbox" id="global-toggle" checked>
+                <label for="global-toggle" class="toggle-slider"></label>
+            </div>
+        </header>
+
+        <main>
+            <div class="current-state">
+                <p class="label">Current State</p>
+                <h2 id="current-mode">Deep Reading</h2>
+                <div class="mode-visualizer">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </div>
+            </div>
+
+            <div class="control-group">
+                <div class="control-header">
+                    <span>Intensity</span>
+                    <span id="intensity-value">50%</span>
+                </div>
+                <input type="range" id="intensity-slider" min="0" max="100" value="50">
+            </div>
+
+            <div class="mode-grid">
+                <button class="mode-btn active" data-mode="reading">Reading</button>
+                <button class="mode-btn" data-mode="writing">Writing</button>
+                <button class="mode-btn" data-mode="coding">Coding</button>
+                <button class="mode-btn" data-mode="deadline">Deadline</button>
+            </div>
+        </main>
+
+        <footer>
+            <button id="site-override" class="secondary-btn">Always play here</button>
+            <div class="status-indicator">
+                <span class="dot"></span> Live Detection
+            </div>
+        </footer>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
